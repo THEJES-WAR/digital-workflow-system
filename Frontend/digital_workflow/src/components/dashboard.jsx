@@ -29,7 +29,7 @@ export default function Dashboard({ onLogout }) {
           </p>
         </section>
 
-        <section className="rounded-xl border border-slate-800 bg-slate-900/60 p-4 shadow-sm">
+        <section className="rounded-xl border-slate-800 bg-slate-900/60 p-4 shadow-sm">
           <h2 className="text-sm font-medium text-slate-100">Quick Stats</h2>
           <ul className="mt-3 space-y-2 text-xs text-slate-300">
             <li className="flex items-center justify-between">
